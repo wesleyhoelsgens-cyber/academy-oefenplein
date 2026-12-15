@@ -213,7 +213,25 @@ const academyData = {
                     ]
                 }
             }, [
-                createEindexamenOnderdeel(),
+                {
+                    ...createEindexamenOnderdeel(),
+                    naam: "Proeven van bekwaamheid",
+                    beschrijving: "Bereid je voor op de proeve van Traiteur in leerjaar 2.",
+                    themas: [{
+                        id: "traiteur-proeve-voorbereiding",
+                        naam: "Voorbereiding",
+                        modules: [{
+                            id: "traiteur-mijn-proeve",
+                            titel: "Mijn proeve",
+                            type: "Zelfstudie",
+                            duur: "Tot aan je examendag",
+                            beschrijving: "Plan je voorbereiding, werk je verslag uit en controleer waarop je wordt beoordeeld.",
+                            bestand: "modules/traiteur/leerjaar-2/proeven-van-bekwaamheid/mijn-proeve.html",
+                            actieLabel: "Open mijn proeve",
+                            beschikbaar: true
+                        }]
+                    }]
+                },
                 createWarmeBereidingstechniekenOnderdeel()
             ])
         ]),

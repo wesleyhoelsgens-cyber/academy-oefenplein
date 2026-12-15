@@ -1,0 +1,331 @@
+<!doctype html><html lang=nl><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Mijn proeve · Traiteur 2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6f3;color:#302339;font:16px/1.45 system-ui,sans-serif}main{max-width:1070px;margin:auto;padding:28px 30px}h1,h2,p{margin:0}h1{font-size:36px;letter-spacing:-1.6px}small{font-size:12px;letter-spacing:1.55px;font-weight:750;color:#79447a}button,input{font:inherit;color:inherit}button{background:none;border:none;padding:0;cursor:pointer}button:focus-visible,summary:focus-visible{outline:3px solid #cf8529;outline-offset:3px}header,.row,main nav{display:flex;align-items:center;justify-content:space-between;gap:14px}header{margin-bottom:18px}#panel{background:linear-gradient(112deg,#411947,#683669);color:white;padding:23px 30px 19px;border-radius:20px}.dates{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}.dates>div{border-left:1px solid #ffffff44;padding-left:28px}.dates span{display:block;color:#ecd9ee;font-size:14px;margin-bottom:4px}.dates b{font-size:21px;display:block}.dates em{font-size:14px;font-style:normal;color:#fce6b8}input[type=date]{color-scheme:dark;background:#ffffff12;border:1px solid #ffffff66;padding:8px 13px;border-radius:9px;width:100%;margin-top:3px}#route{display:flex;position:relative;margin-top:24px}#route:before{content:'';position:absolute;left:10%;right:10%;height:2px;top:14px;background:#bc9bbb}#route button{flex:1;z-index:1;font-size:14px;color:#fff}#route b{display:block;background:#57295d;border:1px solid #dec4df;border-radius:50%;width:30px;line-height:28px;margin:0 auto 6px}#route button:hover b,#route button:first-child b{background:#ffdf9a;color:#452049;border-color:#ffdf9a}.row{margin:24px 0 14px}h2{font-size:22px;letter-spacing:-.6px}#grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.tile{background:white;border:1px solid #e6dfe6;border-radius:16px;box-shadow:0 3px 8px #2c113006;text-align:left;display:flex;gap:18px;align-items:center;padding:21px;transition:.18s}.tile:hover{border-color:#9c709f;transform:translateY(-2px);box-shadow:0 5px 13px #2f12300e}.badge{width:53px;height:53px;border-radius:16px;display:grid;place-items:center;flex:none}.badge svg{width:29px;height:29px}svg{width:20px;height:20px;vertical-align:middle;flex:none}.tile b{font-size:20px;letter-spacing:-.6px}.tile span{display:block;color:#635f69;font-size:14px;margin:3px 0 11px}.tile strong{font-size:13px;font-weight:600;color:#754573}.tile>svg{margin-left:auto}.done{background:#e8f6ee;border-color:#a6d9bb}.done strong{color:#17643e}#count{font-size:14px;font-weight:600}progress{width:125px;vertical-align:middle;height:10px;accent-color:#28755d;margin-left:10px}main nav{margin:21px 0;padding:16px 0;border-block:1px solid #ded5df}main nav button{font-weight:600;font-size:15px;color:#59275f}main nav svg{margin-right:8px}main nav button:hover{text-decoration:underline}footer{color:#665d69;font-size:14px;text-align:center}dialog{border:none;border-radius:20px;color:inherit;padding:26px;width:min(560px,94%);max-height:88dvh}dialog::backdrop{background:#27132b88}dialog h2{font-size:24px}dialog p{margin:14px 0;color:#58485d}dialog .row{margin:0}#close{font-size:26px;width:38px;flex:none}details{border-top:1px solid #e3dce4;padding:14px 0}summary{cursor:pointer;font-weight:650}dialog label{display:flex;align-items:center;gap:9px;font-size:14px;cursor:pointer;color:#16634e}input[type=checkbox]{width:20px;height:20px;accent-color:#187655}#back{background:#55235b;color:white;border-radius:9px;padding:10px 16px;margin-top:14px}#help{color:#704573;font-weight:600}#msg{color:#96341b}
+@media(max-width:900px){main{padding:18px 14px}.dates{grid-template-columns:1fr 1fr;gap:15px}.dates label{grid-column:span 2;display:flex;align-items:center;justify-content:space-between}input[type=date]{width:55%;min-width:0}.dates>div{border:0;padding:0}.dates b{font-size:16px}dialog h2{overflow-wrap:anywhere}#grid{grid-template-columns:1fr;gap:10px}#panel{padding:16px 12px}#route button{font-size:clamp(10px,2.7vw,14px);width:20%}#route{margin-top:15px}main nav{display:grid;grid-template-columns:1fr 1fr}main nav button{text-align:left;font-size:13px}main nav svg{margin-right:4px}.tile{padding:14px 11px;gap:10px}.tile b{font-size:17px;overflow-wrap:anywhere}.tile span{font-size:13px;margin:2px 0 5px}.badge{width:41px;height:45px}h1{font-size:30px}h2{font-size:18px}progress{display:block;margin:3px 0;width:95px}#help{font-size:13px}.row{margin:15px 0 10px}dialog{padding:20px}.tile>svg{width:14px}}
+@media(min-width:901px){#grid{grid-template-columns:repeat(3,1fr)}.tile{padding:18px 15px;gap:12px}.badge{width:40px;height:44px}.badge svg{width:24px}.tile b{font-size:18px}.tile span{min-height:41px;margin:3px 0}.tile>svg{width:14px}.tile{align-items:flex-start}.tile>svg{margin-top:12px}}
+@media(min-width:601px) and (max-width:900px){#grid{grid-template-columns:1fr 1fr}.tile span{min-height:38px}}
+#season{display:flex;gap:8px}#season button,#find{border:1px solid #c8b9cc;border-radius:9px;padding:10px;width:100%}#season button[aria-pressed=true]{background:#56255b;color:white}#find{margin:12px 0}#list{max-height:30vh;overflow:auto;background:#faf7f5;border-radius:10px}#list div{padding:11px 15px;border-bottom:1px solid #e8dee3}#list b{display:block;color:#58295d}#source{font-size:14px}#content details:first-child{margin-top:15px}
+#final{display:flex;align-items:center;width:100%;margin-top:14px;gap:14px;padding:15px 20px;border-radius:14px;border:1px solid #cfbed5;background-color:#f1e9f4;color:#552559;text-align:left}#final.done{background:#e8f6ee;color:#17643e}#final strong{margin-left:auto;font-size:13px}#final span{font-size:14px}#final:hover{border-color:#714673}article{padding:14px 0;border-bottom:1px solid #eee}article input{flex:none}article label{font-size:16px;align-items:flex-start;color:#302339}article aside,article details{margin:6px 0 0 33px;font-size:14px;color:#62546a;border:0;padding:0}summary small{letter-spacing:0;white-space:nowrap}h3{color:#56255b}@media(max-width:620px){#final{padding:13px;gap:6px}#final span{display:none}#final strong{max-width:108px}} #duo{margin:18px 0 20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}#duo div{padding:14px;background:#f4edf6;border-radius:12px;font-size:15px}#duo div+div{background:#e8f4f1}#duo b{display:block;margin-bottom:6px;color:#52245b}#duo div+div b{color:#11685d}.coach>summary{padding-right:4px;color:#53265b}.coach .unit{margin:16px 0 6px;padding:0 6px 12px;border-bottom:1px solid #eee}.coach .unit:last-child{border:0;padding-bottom:0}.unit p{margin:8px 0 10px}.unit li{margin-bottom:6px}.coach label{font-weight:600}.coach summary:has(~ .unit) {line-height:1.55}.coach aside{font-size:14px;color:#61516a;margin-top:8px}.coach details{padding:9px 0}#content .duohint{font-size:14px;margin:10px 0} @media(max-width:480px){#duo{grid-template-columns:1fr;gap:7px;margin:12px 0}#duo div{padding:10px 12px}#duo b{margin-bottom:2px}.coach{padding:11px 0}}
+.explain{margin:12px 0;color:#504357}.explain p:empty{display:none}#cost{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}#cost div{background:#e8f4f1;border-radius:12px;padding:13px;font-size:15px}#cost b{display:block;color:#12695d;margin-bottom:5px}#cost div+div{background:#f4edf6}#cost div+div b{color:#56255b}#content summary{overflow-wrap:anywhere}#content details:has(>label input:checked)>summary:after,.unit:has(input:checked)>b:after{content:" ✓";color:#16634e}@media(max-width:480px){#cost{grid-template-columns:1fr}}.task{display:block;margin-top:16px}.coach:has(input):not(:has(input:not(:checked)))>summary:after{content:" ✓";color:#16634e}.more{margin-top:12px;color:#156655}.more div{color:#504357;margin-top:8px}table{width:100%;border-collapse:collapse;font-size:clamp(11px,3vw,14px);margin:12px 0}th,td{text-align:left;padding:6px 2px;border-bottom:1px solid #ccc}.coach .unit{margin-top:6px;padding:0 0 8px} .coach .unit .explain{margin-top:6px}#notice,.note8{background:#f1eaf5;padding:14px 17px;border-radius:14px;color:#492853;font-size:15px;margin:17px 0}#notice{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}#notice #again{font-weight:700;text-decoration:underline;background:none;border:0;padding:4px}#content .unit h4{margin:17px 0 0;color:#482754;font-size:16px}#content .unit .explain{margin:5px 0 10px}#content .note8 p{margin:6px 0}#content .coach>summary{line-height:1.35}#content .meta8{font-size:14px;color:#754984;font-weight:650;margin-top:8px}#content .unit{padding-bottom:6px}#content .unit+.unit{border-top:1px solid #e8dfeb}#docs{background:#582661;color:white;border:0;padding:10px 15px;border-radius:12px;font-weight:650}</style>
+<main><header><div><small>TRAITEUR &nbsp; / &nbsp; LEERJAAR 2</small><h1>Mijn proeve</h1></div><button id=help>Hoe werkt dit?</button></header>
+<section id=panel><div class=dates><label><span>Mijn examendatum</span><input id=date type=date min=2000-01-01 max=2100-12-31></label><div><span>Uiterlijk inleveren</span><b id=due>14 dagen vooraf</b><em id=left>Voorbereidingsopdracht</em></div><div><span>Tot mijn proeve</span><b id=until>Vul je datum in</b><em id=when>Vraag je docent</em></div></div><div id=route></div></section>
+<div id=notice><span><b>Werk je voorbereiding uit in Word.</b> Lever je verslag uiterlijk twee weken vóór de proeve zelf in via de ELO.</span><button id=docs>Bestanden in de ELO</button><button id=again>Lees uitleg</button></div><div class=row><h2>Mijn voorbereiding</h2><div><span id=count></span><progress max=6 id=bar aria-label="Afgeronde deelgebieden"></progress></div></div><section id=grid></section><button id=final><b>Mijn examencheck</b><span>Voldoe ik aan de eisen?</span><strong id=finalCount></strong> ›</button><nav></nav>
+<footer>Zelfstudie · Je vinkjes houden bij wat je hebt doorgenomen. Je levert zelf in via de ELO.<div id=msg></div></footer></main>
+<dialog aria-labelledby=heading><div class=row><h2 id=heading></h2><button id=close aria-label=Sluiten>×</button></div><div id=content></div><button id=back>Terug naar overzicht</button></dialog>
+<script>
+const $=s=>document.querySelector(s),box=$('dialog'),key='traiteur-pvb-v09'
+let state={};try{let stored=localStorage.getItem(key);state=JSON.parse(stored||localStorage.getItem('traiteur-pvb-v08')||localStorage.getItem('traiteur-pvb-v071')||localStorage.getItem('traiteur-pvb-v07')||localStorage.getItem('traiteur-pvb-v063'))||{};if(!stored)Object.keys(state).filter(k=>k.startsWith('2-')||['5-4','5-6','review12','review14','review45'].includes(k)).forEach(k=>delete state[k]);}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{$('#msg').textContent='Opslaan lukt hier niet. Je vinkjes gelden alleen voor deze sessie.'}}
+const icons=['M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2 M12 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M16 4q6 3 0 7 M17 15q5 1 5 6','M2 18h20 M4 18a8 8 0 0 1 16 0 M12 10V6 M10 6h4 M4 21h16','M5 2h14v20H5z M8 6h8v3H8z M9 13h.2 M12 13h.2 M15 13h.2 M9 17h.2 M12 17h.2 M15 17h.2','M5 2h10l5 5v15H5z M14 2v6h6 M9 12h7 M9 16h6','M9 6l6 6-6 6','M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l4 2','M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z','M2 5h8l2 3h10v12H2z','M3 6l2 2 4-5 M12 6h9 M3 16l2 2 4-5 M12 16h9']
+const icon=i=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[i]+'"/></svg>'
+const lists=[{"Aardappels": "kruimige aardappel(Doré), vastkokende aardappel (Nicola), zoete aardappel", "Groenten": "Tomaat, komkommer, uien, aubergine, paprika, courgette, rucola, snijbonen, venkel, boswortel", "Kruiden": "Peterselie en dragon", "Zuivel": "Crème fraîche, kookroom, slagroom, roomboter", "Fruit": "Aardbeien, frambozen, rabarber en blauwe bessen", "Vlees/gevogelte": "Varkenshaas en hele kip", "Vis": "Zalmfilet en doradefilet", "Schaal-/schelpdieren": "Gamba’s en inktvistubes", "Vega eiwit": "Tempeh", "Brood": "Zuurdesem en casino wit", "Kaas": "Mascarpone en oude kaas", "Olie en vet": "Olijfolie, zonnebloemolie", "Eieren": "Eieren, eiwit en eigeel", "Zetmeel": "Tagliatelle en parboiled rijst en risotto", "DKW": "Witte chocolade, melkchocolade, hazelnoten, pistache, gele rozijnen,", "Convenience": "Alsa mousse classic aardbei, Debic tiramisu, kalfsfond, kipfond, visfond"}, {"Aardappels": "Aardpeer, kruimige aardappel (Eigenheimer), Roseval", "Groenten": "Knolselderij, pompoen, uien, witlof, rode biet, champignons, little gem, bloemkool", "Kruiden": "Selderij en bieslook", "Zuivel": "Crème fraîche, kookroom en slagroom, roomboter", "Fruit": "Mango, citroen, ananas en appel", "Vlees/gevogelte": "Varkensfilet en parelhoenfilet/supreme", "Vis": "Zeebaars en tonijnfilet", "Vega eiwit": "Tofu", "Schaal-/schelpdieren": "Mosselen en Hollandse garnalen", "Brood": "Zuurdesem en casino wit", "Kaas": "Jonge geitenkaas en Parmezaanse kaas", "Olie en vet": "Olijfolie, zonnebloemolie", "Eieren": "Eieren, eiwit en eigeel", "Zetmeel": "Parboiled rijst, risotto en papardelle", "DKW": "Melkchocolade, witte chocolade, amandelen, hazelnoten, gedroogde pruimen", "Convenience": "Alsa mousse classic chocolade, Debic panna cotta, kalfsfond, kipfond, visfond"}]
+icons.push('M3 5h18v16H3z M3 10h18 M7 3v4 M17 3v4 M7 15l3 3 6-6','M3 7l9-4 9 4v11l-9 4-9-4z M3 7l9 4 9-4 M12 11v11 M8 5l9 4')
+const data=[
+  [
+    "Mijn menu",
+    "Welke drie gerechten ga ik maken?",
+    "#fbeadb",
+    "#aa521e",
+    [
+      "Welke ingrediënten mag ik gebruiken?",
+      "Vraag je docent welke seizoenslijst geldt. Kies één lijst voor je hele menu."
+    ],
+    [
+      "Wat past bij elkaar?",
+      "Bedenk een amuse, een hoofdgerecht en een dessert voor twee personen. Hoe verschillen de gerechten in smaak, structuur en presentatie?"
+    ],
+    [
+      "Welke technieken kies ik?",
+      "Gebruik minimaal vier complexere technieken uit het e-book <i>Bereiden verdieping</i>. Elke bereidingstechniek mag maar één keer voorkomen. Welke techniek voegt echt iets toe aan je gerecht?<details class=\"more\"><summary>Controleer op herhaling</summary><div>Gril je al iets voor de amuse? Controleer dan of je bij het hoofdgerecht opnieuw grillen hebt gekozen.</div></details>"
+    ],
+    [
+      "Met welke dieetwens of welk allergeen houd ik rekening?",
+      "Kies één gerecht. Welke ingrediënten en onderdelen moet je controleren? Leg in hoofdstuk 1 uit hoe je rekening houdt met de gekozen wens of het allergeen."
+    ],
+    [
+      "Wat maakt mijn idee vernieuwend?",
+      "Verwerk een trend of innovatie in een gerecht. Welke keuze heb je daardoor gemaakt? Wat merkt je klant ervan?"
+    ],
+    [
+      "Hoe verkoop ik mijn menu?",
+      "Schrijf voor elk gerecht een korte tekst voor een reclamebord. Onderbouw je keuzes apart en vermeld de verschillende bronnen die je hebt gebruikt."
+    ],
+    [
+      "Wat hoort in mijn recepten?",
+      "Werk elk gerecht voor twee personen uit. Vermeld hoeveelheden, stappen, kritieke punten, materialen en allergenen. Kan een ander je recept volgen?"
+    ],
+    [
+      "Wat is verplicht bij het dessert?",
+      "Je dessert voor twee personen moet een <b>convenience mousse</b> als basis hebben. Gebruik daarvoor een mousseproduct van de gekozen lijst. Je bepaalt zelf hoe je het verwerkt en presenteert. Welke smaak of structuur wil je naast de mousse laten uitkomen?<details class=\"more\"><summary>Welke mousse staat op mijn lijst?</summary><div>Zomer: Alsa mousse classic aardbei.<br>Winter: Alsa mousse classic chocolade.<p>Ook tiramisu en panna cotta staan op de lijsten. De opdracht vraagt specifiek om mousse. Vraag je docent vooraf om bevestiging als je een andere basis overweegt.</p></div></details>"
+    ]
+  ],
+  [
+    "Mijn assistent",
+    "Hoe geef ik de hele proeve leiding?",
+    "#f2e7fa",
+    "#79488c",
+    [
+      "Mijn werkplanning voor twee",
+      "Regel zelf je assistent. Maak in hoofdstuk 8 voor alle drie de gerechten een mise-en-placelijst (MEP) voor jezelf en één voor je assistent. Zet in je werkplanning wie wat doet, in welke volgorde en hoeveel tijd elke taak maximaal mag kosten."
+    ],
+    [
+      "Mijn instructie voorbereiden",
+      "Wanneer geef je instructie en hoe houd je tijdens de hele proeve zicht op het werk van je assistent? Reserveer daar tijd voor in je planning.<p><b>Uit de les Personeel</b> · Pak de praktijkopdracht <i>Instructie geven</i> erbij (p. 3–5). Oefen de vijf fasen met een taak uit je eigen menu. Voorbereiden, inleiden, voordoen, oefenen en feedback geven, en samen evalueren.</p>"
+    ],
+    [
+      "Overleggen en taken verdelen",
+      "Bespreek met je assistent hoe jullie werken en wat het resultaat moet zijn. Verdeel de basistaken op basis van wat je assistent kan."
+    ],
+    [
+      "Instructie geven",
+      "Geef duidelijke instructies over de bereiding. Blijf je assistent ook buiten het geplande instructiemoment begeleiden.<p><b>Tip</b> · Vraag vóór je instructie of de examinator klaar is om mee te kijken.</p>"
+    ],
+    [
+      "Motiveren en feedback geven",
+      "Moedig je assistent tijdens het werk aan en geef feedback volgens een techniek uit de les."
+    ],
+    [
+      "Hygiëne en presentatie controleren",
+      "Controleer tijdens het werk of je assistent hygiënisch werkt en of de gerechten er aantrekkelijk uitzien. Stuur bij waar nodig en controleer het resultaat opnieuw."
+    ]
+  ],
+  [
+    "Mijn inkoop en kostprijs",
+    "Wat koop ik in en wat kost mijn menu?",
+    "#dcf2ef",
+    "#14695e",
+    [
+      "Waar haal ik mijn prijzen vandaan?",
+      "Vraag je docent welke prijsbron en btw-afspraak je gebruikt. Noteer per ingrediënt de bron, datum, verpakkingsinhoud en prijs."
+    ],
+    [
+      "Blijf ik binnen € 30 voor twee?",
+      "Tel per ingrediënt de hoeveelheden voor het hele menu op. Bereken hoeveel besteleenheden je nodig hebt. Tel de kosten van alle besteleenheden op in hoofdstuk 7.<details class=\"more\"><summary>Een verpakking delen</summary><div>Voor twee gerechten heb je samen 200 ml room nodig. Je koopt één pakje van 250 ml voor € 1,50. Tel € 1,50 één keer mee voor de inkoop. Bij 300 ml heb je twee pakjes nodig voor € 3,00.</div></details>"
+    ],
+    [
+      "Hoe verwerk ik verlies?",
+      "Noteer bruto en netto gewicht. Deel de inkoopkosten door de bruikbare hoeveelheid in kg of liter. Dat is de gecorrigeerde inkoopprijs. Licht toe wat je met de rest doet. Tel verlies één keer mee.<details class=\"more\"><summary>Wat als ik alleen de filets gebruik?</summary><div>Stel dat een hele kip € 12 kost en dat je alleen 300 g filet gebruikt. Gooi je de rest weg, dan kost de bruikbare filet € 12 ÷ 0,300 kg = € 40 per kg. Je rekent € 12 toe aan het gerecht. Gebruik je andere delen ook, verdeel de kosten zonder dubbeltelling. Bespreek hergebruik buiten de proeve met je docent.</div></details>"
+    ],
+    [
+      "Wat kost elk gerecht per persoon?",
+      "Gebruik in hoofdstuk 2–4 de kosten van de gebruikte hoeveelheden, inclusief verlies. Bereken in hoofdstuk 5 per gerecht het totaal voor twee en deel dat door twee. Licht de 5%-regel uit het format toe volgens de lesafspraak.<details class=\"more\"><summary>Inkoop en verbruik vergelijken</summary><div>Een pompoen van 1 kg kost € 4. Na schoonmaken blijft 800 g bruikbaar. De gecorrigeerde prijs is € 5 per kg. Voor 300 g reken je € 1,50 als je de overige 500 g bruikbaar houdt voor verder gebruik. Voor het inkoopbudget telt de hele € 4.</div></details>"
+    ],
+    [
+      "Wat zet ik in mijn verslag?",
+      "Zet je bestellijst met het inkoopbedrag in hoofdstuk 7. Laat in hoofdstuk 5 apart zien wat de gerechten kosten en of je inkoop binnen het budget blijft. Kan iemand beide bedragen narekenen?"
+    ]
+  ],
+  [
+    "Mijn werkplanning",
+    "Wie doet wat en wanneer?",
+    "#fcefd0",
+    "#965e0b",
+    [
+      "Wie doet wat?",
+      "Maak in hoofdstuk 8 een werkplanning voor alle drie de gerechten. Noteer per taak wie het doet, in welke volgorde en hoeveel minuten de taak maximaal mag duren.<details class=\"more\"><summary>Leeg schema voor je eigen planning</summary><div>Gebruik per fase zoveel taakregels als je nodig hebt. Kies zelf waar je instructie past.<table><tr><th>Fase</th><th>Mijn taak</th><th>Assistent</th><th>Min.</th></tr><tr><td>Start</td><td>…</td><td>…</td><td>…</td></tr><tr><td>Bereiden</td><td>…</td><td>…</td><td>…</td></tr><tr><td>Afronden</td><td>…</td><td>…</td><td>…</td></tr></table>Werk je eigen indeling uit in het Word-format.</div></details>"
+    ],
+    [
+      "Wat moet eerst klaar zijn?",
+      "Welke bereiding duurt het langst? Welke stappen kunnen tegelijk? Reserveer tijd om je assistent instructie en feedback te geven."
+    ],
+    [
+      "Wanneer ga ik verpakken?",
+      "Kies zelf het moment waarop je van bereiden naar verpakken gaat. Binnen 120 minuten moeten de drie gerechten ook geëtiketteerd zijn en in de koeling staan. Hoe toets je of dat haalbaar is?"
+    ]
+  ],
+  [
+    "Mijn eindproducten",
+    "Hoe presenteer en verpak ik mijn gerechten?",
+    "#fae6e9",
+    "#973756",
+    [
+      "Hoe controleer ik de kwaliteit?",
+      "Proef de combinatie. Controleer structuur, temperatuur, porties en opmaak. Wat pas je aan als het resultaat afwijkt? Werk veilig en voorkom kruisbesmetting."
+    ],
+    [
+      "Welke verpakking en welk etiket passen erbij?",
+      "Hoe blijft het gerecht aantrekkelijk en hoe sluit je verpakking aan bij een actuele ontwikkeling? Controleer elk etiket met de bijlage <i>Etiket maken</i>.<details class=\"more\"><summary>Wat controleer ik op het etiket?</summary><div>Productnaam, ingrediënten van meest naar minst met duidelijk gemarkeerde allergenen, nettohoeveelheid, houdbaarheidsdatum, bewaarinstructie, bereidingsadvies en je naam als producent.</div></details>"
+    ],
+    [
+      "Hoe warmt de klant het hoofdgerecht op?",
+      "Geef de ondernemer een opwarmadvies. Regenereer daarna het hoofdgerecht en presenteer het. Wat gebeurt er met de smaak en de structuur?"
+    ]
+  ],
+  [
+    "Mijn verslag",
+    "Wat lever ik in via de ELO?",
+    "#e4ecfc",
+    "#385d9d",
+    [
+      "1. Menu",
+      "Welke keuzes heb je gemaakt en waarom? Neem de drie verkoopteksten, bronnen, seizoenslijst, technieken, dieetwens of allergeen en innovatie mee.<details class=\"more schrijf\"><summary>Schrijftip als je vastloopt</summary><div>Schrijf eerst voor de klant. Wat krijgt die op het bord? Licht daarna je keuze toe. Leg je drie recepten naast elkaar en controleer de seizoenslijst, de vier complexe technieken en eventuele herhaling. Noteer welke bron je waarvoor hebt gebruikt.</div></details>"
+    ],
+    [
+      "2. Amuse",
+      "Noteer ingrediënten voor twee, bereidingswijze, kritieke punten, materialen en allergenen.<details class=\"more schrijf\"><summary>Schrijftip als je vastloopt</summary><div>Volg in gedachten de bereiding van de eerste handeling tot het serveren. Komt elk ingrediënt uit je werkwijze terug in de tabel voor twee personen? Waar kan het misgaan en hoe herken je dat?</div></details>"
+    ],
+    [
+      "3. Hoofdgerecht",
+      "Noteer hoeveelheden voor twee, bereidingswijze, kritieke punten, materialen en allergenen. Bereid je opwarmadvies voor.<details class=\"more schrijf\"><summary>Schrijftip als je vastloopt</summary><div>Laat iemand je recept lezen zonder uitleg. Waar ontbreekt nog informatie over de bereiding of het opwarmen? Vul die aan en controleer de hoeveelheden en allergenen.</div></details>"
+    ],
+    [
+      "4. Dessert",
+      "Werk je eigen dessert met convenience mousse uit voor twee personen. Vermeld hoeveelheden, stappen, kritieke punten, materialen en allergenen.<details class=\"more schrijf\"><summary>Schrijftip als je vastloopt</summary><div>Begin bij de mousse die op jouw seizoenslijst staat. Wat doe je ermee en wat voeg je zelf toe? Controleer of je alle onderdelen hebt beschreven en berekend voor twee personen.</div></details>"
+    ],
+    [
+      "5. Calculatie",
+      "Bereken de kostprijs per gerecht en per persoon. Toon de gecorrigeerde inkoopprijs bij verlies. Zet het inkoopbedrag uit hoofdstuk 7 er apart naast. In het originele format is het voorgerecht de amuse.<details class=\"more schrijf\"><summary>Schrijftip als je vastloopt</summary><div>Begin met één ingrediënt. Zet de inkoopprijs, de bruikbare hoeveelheid en het verbruik in dezelfde eenheid naast elkaar. Reken daarna per gerecht en per persoon. Houd de bestelkosten apart en licht de 5%-regel toe zoals in de les afgesproken.</div></details>"
+    ],
+    [
+      "6. Materialen",
+      "Noteer gereedschap, apparatuur, servies en verpakkingen.<details class=\"more schrijf\"><summary>Schrijftip als je vastloopt</summary><div>Loop elk recept langs van klaarzetten tot verpakken. Wat heb je op elk moment nodig? Controleer wat op school aanwezig is en wat je zelf moet meenemen.</div></details>"
+    ],
+    [
+      "7. Bestellijst",
+      "Noteer per ingrediënt de totale hoeveelheid en besteleenheden. Bereken volgens de voorlopige lesafspraak het volledige inkoopbedrag.<details class=\"more schrijf\"><summary>Schrijftip als je vastloopt</summary><div>Zoek ingrediënten die je in meerdere gerechten gebruikt. Tel de hoeveelheden op voordat je het aantal verpakkingen bepaalt. Noteer welke prijs je gebruikt, waar je die vond en op welke datum.</div></details>"
+    ],
+    [
+      "8. Planning",
+      "Maak voor jullie allebei een eigen MEP-lijst. Plan per taak wie die uitvoert, de volgorde en de maximale tijd. Beschrijf het verpakken, de porties en de etiketten.<details class=\"more schrijf\"><summary>Schrijftip als je vastloopt</summary><div>Leg jullie twee lijsten naast elkaar. Kunnen jullie tegelijk beginnen? Waar moet de een op de ander wachten? Controleer of er tijd is voor instructie, controle en verpakken.</div></details>"
+    ],
+    [
+      "9. Reflectie",
+      "Wat ging goed, wat kon beter en wat heb je geleerd tijdens de voorbereiding?<details class=\"more schrijf\"><summary>Schrijftip als je vastloopt</summary><div>Kies één moment uit de voorbereiding waarop je een keuze hebt gemaakt. Wat was het effect en wat zou je de volgende keer anders doen?</div></details>"
+    ]
+  ]
+]
+function ingredients(){
+ const wrap=document.createElement('section')
+ wrap.innerHTML='<div id="season"><button>Zomer</button><button>Winter</button></div><input id="find" type="search" aria-label="Zoek een ingrediënt" placeholder="Zoek een ingrediënt…" hidden><div id="list" tabindex="0"></div><p id="source">Bijlage 1 · Proeve jaar 2, p. 6. Ook de aanwezige specerijen en basisingrediënten zoals bloem en suiker zijn toegestaan.</p>'
+ box.querySelector('details label').before(wrap)
+ const buttons=wrap.querySelectorAll('button'),find=$('#find')
+ const norm=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace('pappardelle','papardelle')
+ function filter(){
+ let q=norm(find.value.trim()),season=state.season
+ $('#list').innerHTML=Object.entries(lists[season]).filter(([k,v])=>norm(k+' '+v).includes(q)).map(([k,v])=>'<div><b>'+k+'</b>'+v+'</div>').join('')||'<div>Geen vermelding in deze lijst. Vraag bij twijfel je docent.</div>'
+ $('#list').scrollTop=0
+ }
+ function select(n){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===n));find.hidden=false;state.season=n;filter()}
+ buttons.forEach((b,j)=>b.onclick=()=>{select(j);save()})
+ find.oninput=filter
+ if(lists[state.season])select(state.season)
+}
+const info=[
+ [
+  "Start",
+  "Je voorbereiding begint een halfjaar vooraf. In jaar 1 kreeg je de recepten. Dit jaar bedenk je het menu zelf en begeleid je een assistent. Kies vandaag één gerechtidee."
+ ],
+ [
+  "Voorbereiden",
+  "Vraag je docent om de examendatum en de seizoenslijst. Regel je assistent en bespreek op je leerbedrijf wat je kunt testen. Controleer bij je mentor hoe je je aanmeldt."
+ ],
+ [
+  "Uitwerken",
+  "Werk in het officiële Word-format. Bewaar je bronnen, prijzen en feedback. Test of je planning binnen 120 minuten past."
+ ],
+ [
+  "Inleveren",
+  "<b>1 · Uiterlijk twee weken vooraf</b><br>Ga in de ELO naar Examinering → Proeve van bekwaamheid – Voorbereidingsopdracht. Upload je volledige Word-verslag voor Traiteur jaar 2 en lever het in. ",
+  "<b>2 · Vóór deelname</b><br>Je mag pas meedoen als je docent je voorbereiding heeft goedgekeurd. Neem je goedgekeurde opdracht en je stappenplan mee.",
+  "<b>3 · Op de examendag</b><br>Kies in de ELO bij 3293 (P3-K1) én bij 3294 (P3-K2) apart voor Inleveren zonder bestand. De beoordelaar uploadt het formulier. Je cijfers zijn definitief zodra ze in Eduarte staan."
+ ],
+ [
+  "Mijn examendag",
+  "180 minuten op school. Neem je assistent, goedgekeurde opdracht, stappenplan, messen, keukendoek, bedrijfskleding, stevige schoenen en zo nodig verpakkingsmateriaal mee.",
+  "5 min briefing en 15 min voorbereiding. Controleer de ingrediënten. In 120 minuten bereid, verpak en etiketteer je drie gerechten en zet je ze in de koeling. Geef je assistent tijdens de hele proeve leiding en controleer het werk.",
+  "Bespreek in 10 minuten je keuzes, kosten en opwarmadvies met de ondernemer. Regenereer daarna het hoofdgerecht en presenteer het. Maak schoon (20 min) en kijk terug (10 min).",
+  "Lever in de ELO bij 3293 en 3294 apart in zonder bestand. De beoordelaar uploadt de beoordeling."
+ ],
+ [
+  "Beoordeling",
+  "Twee examinatoren geven twee cijfers. Bij 3293 gaat het om bereiden, presenteren en innoveren. Bij 3294 om plannen, kosten berekenen en instructies geven. Bij voldoende resultaten is je cijfer per kerntaak het gemiddelde van de drie beoordelingsaspecten.",
+  "Per beoordelingsaspect gemiddeld minimaal 5,5. Voor de indicator met een ster over voedselveiligheid en kruisbesmetting minimaal 6,0. Je cijfers zijn definitief in Eduarte."
+ ],
+ [
+  "Documenten & ELO",
+  "Open bij Traiteur de cursus Informatie & Examinering. Kies Examinering → Proeve van bekwaamheid – Voorbereidingsopdracht. Controleer Jaar 2 en de codes 3293 en 3294.",
+  "Download de proeve, het Word-format, Etiket maken en het beoordelingsformulier. Lees stap 0 op pagina 2 en 3. De aparte ELO-opdracht Stappenplan hoort bij jaar 1."
+ ],
+ [
+  "Hoe werkt dit?",
+  "Bekijk de zes tegels in je eigen volgorde. Vink aan wat je hebt doorgenomen. Voorbeelden zijn optioneel. Mijn examencheck heeft een eigen teller.",
+  "Deze zelfstudie geeft alleen informatie. Maak en bewaar je opdrachten zelf. Inleveren doe je via de ELO. Vinkjes zijn geen beoordeling of toelating.",
+  "De datum en vinkjes blijven in deze browser op dit apparaat zolang de browser ze bewaart. De officiële opdracht in de ELO is leidend."
+ ]
+]
+const indicators=[["Werkt volgens de productieplanning en de receptuur.", "Zorgt voor de benodigde ingrediënten, materialen en middelen.", "Gebruikt op de juiste, veilige wijze gereedschappen en apparatuur.", "Past deskundig bereidingstechnieken toe.", "Werkt voedselveilig, voorkomt kruisbesmetting* en houdt zich aan de hygiënecode.", "De gerechten hebben de juiste consistentie en temperatuur.", "De gerechten hebben de juiste verhouding en portionering.", "De gerechten hebben passende smaakcombinaties en zijn goed op smaak."], ["Kiest passende presentatie- en/of decoratiematerialen.", "Werkt vlot en hygiënisch bij het opmaken van de presentatie van de traiteursproducten.", "De gerechten zijn visueel aantrekkelijk gepresenteerd.", "Houdt bij het verpakken rekening met trends en ontwikkelingen."], ["Onderzoekt verschillende bronnen bij het maken van de receptuur.", "Presenteert zijn receptuur aan de examinator en onderbouwt dit met argumenten.", "Bedenkt creatieve bereidingen die aansluiten op trends en ontwikkelingen in de traiteursbranche."], ["Bepaalt deskundig welke versproducten, ingrediënten, materialen en middelen nodig zijn.", "Schat de benodigde tijd voor de productieactiviteiten realistisch in.", "Zet de assistent in, rekening houdend met diens capaciteiten."], ["Verzamelt alle relevante gegevens van grond- en hulpstoffen.", "Berekent de kostprijs van de drie gerechten en blijft daarbij binnen het budget.", "Presenteert helder de gegevens van de kostprijsberekening."], ["Geeft de assistent heldere instructies over het bereiden en delegeert de basishandelingen.", "Geeft de assistent feedback volgens de aangeleerde technieken.", "Motiveert en stimuleert de assistent tijdens de werkzaamheden.", "Controleert zorgvuldig dat er hygiënisch wordt gewerkt en dat de producten er aantrekkelijk uitzien", "Overlegt helder met de assistent wat het resultaat moet zijn en hoe zij te werk gaan."]]
+const [req,qs,tips,links]=[[["Vooraf", "0", "PvB p. 2", "Heb ik zelf een amuse, hoofdgerecht en dessert op basis van convenience mousse bedacht voor twee personen?", "1.7", "Verwant"], ["Vooraf", "0", "PvB p. 2 en 6", "Gebruik ik de juiste seizoenslijst en alleen de toegestane aanvullingen?", "4.1", "Verwant"], ["Vooraf", "0", "PvB p. 2", "Houd ik bij één gerecht rekening met een dieetwens of allergeen? Kan ik dit toelichten?", "–", "Gesprek"], ["Vooraf", "0", "PvB p. 2", "Heb ik een trend of innovatie in één product verwerkt en onderbouwd?", "3.3", "Direct"], ["Vooraf", "0", "PvB p. 2–3", "Heb ik minimaal vier complexere technieken uit Bereiden verdieping gekozen en komt elke techniek maar één keer voor?", "1.4", "Verwant"], ["Vooraf", "1", "PvB p. 2", "Heb ik zelf een assistent geregeld en afgesproken wanneer we er zijn?", "4.3", "Verwant"], ["Vooraf", "2", "PvB p. 3", "Blijft de inkoop voor twee personen binnen € 30, dus € 15 per persoon?", "5.2", "Direct"], ["Verslag", "5", "Format • start", "Zijn voorblad, inleiding en inhoudsopgave compleet?", "–", "Format"], ["Verslag", "5", "H1", "Heb ik drie reclamebordteksten en een onderbouwing van alle menukeuzes met verschillende bronnen?", "3.1 3.2", "Verwant"], ["Verslag", "5", "H2", "Staan bij de amuse hoeveelheden voor twee, stappen, kritieke punten, materialen en allergenen?", "1.1", "Verwant"], ["Verslag", "5", "H3", "Is het hoofdgerecht net zo volledig uitgewerkt voor twee personen?", "1.1", "Verwant"], ["Verslag", "5", "H4", "Is het recept voor het dessert met convenience mousse volledig uitgewerkt voor twee personen?", "1.1", "Verwant"], ["Verslag", "2", "H5", "Zijn de kostprijs per gerecht en per persoon en het totale inkoopbedrag afzonderlijk te volgen?", "5.2 5.3", "Direct"], ["Verslag", "3", "H6", "Heb ik apparatuur, gereedschap, servies en verpakkingsmateriaal vermeld?", "4.1", "Verwant"], ["Verslag", "3", "H7", "Staan de benodigde hoeveelheden en besteleenheden voor het hele menu op de bestellijst?", "4.1", "Verwant"], ["Verslag", "3", "H8", "Staan alle taken van ons beiden in volgorde, met minuten, overgang naar verpakken, porties, opmaak en etiketten?", "4.2 4.3", "Verwant"], ["Verslag", "5", "H9", "Beschrijf ik wat goed ging, wat beter kon en wat ik leerde bij de voorbereiding?", "–", "Format"], ["Inleveren", "5", "Stap 0 • ELO", "Heb ik het ingevulde Word-format uiterlijk twee weken voor de proeve bij Voorbereidingsopdracht geüpload?", "–", "Procedure"], ["Inleveren", "5", "Stap 0", "Heeft mijn docent mijn voorbereiding goedgekeurd? Alleen dan mag ik deelnemen.", "–", "Procedure"], ["Examendag", "5", "Stap 0 en 2", "Neem ik mijn goedgekeurde opdracht, stappenplan, messen, bedrijfskleding, stevige schoenen, keukendoek en zo nodig verpakkingsmateriaal mee?", "–", "Procedure"], ["Examendag", "3", "Stap 1–3", "Weet ik wat ik doe na de briefing (5 min), bij het klaarzetten en controleren (15 min) en tijdens bereiden en verpakken (120 min)?", "1.1 4.2", "Verwant"], ["Examendag", "4", "Stap 3", "Zijn alle producten verpakt, gelabeld volgens Etiket maken en in de koeling gezet?", "1.5 2.4", "Verwant"], ["Examendag", "4", "Stap 4", "Kan ik in het ondernemersgesprek bereiding, bewaren, herkomst, toepassing, samenstelling, kosten, alternatieven, diëten, allergenen en trends toelichten?", "3.2", "Gesprek"], ["Examendag", "4", "Stap 4", "Geef ik opwarmadvies, regenereer ik het hoofdgerecht en presenteer ik het?", "1.6 2.3", "Verwant"], ["Examendag", "4", "Stap 5–6", "Hoe reinig ik werkplek en apparatuur en voer ik afval af? Welke keuzes bespreek ik bij de reflectie?", "–", "Uitvoering"], ["Examendag", "5", "ELO", "Lever ik bij 3293 en 3294 elk apart in zonder bestand? De beoordelaar uploadt het formulier. De cijfers zijn definitief in Eduarte.", "–", "Procedure"]], ["Volg ik de volgorde, tijden en hoeveelheden uit mijn planning en recept?", "Heb ik alle ingrediënten, materialen en hulpmiddelen klaargezet?", "Kan ik laten zien hoe ik het gereedschap en de apparatuur veilig gebruik?", "Kan ik uitleggen en laten zien hoe ik elke techniek uitvoer?", "Werk ik volgens de hygiënecode en voorkom ik kruisbesmetting?", "Controleer ik temperatuur en consistentie vóór ik het gerecht aanbied?", "Zijn beide porties gelijk en kloppen de verhoudingen op het bord?", "Heb ik alle onderdelen samen geproefd en de smaak bijgesteld?", "Past het servies of de decoratie bij het product?", "Kan ik vlot en hygiënisch opmaken?", "Zou een klant mijn gerecht zo uit de vitrine kiezen?", "Welke ontwikkeling zie je terug in mijn verpakking en waarom past die bij mijn product?", "Welke verschillende bronnen heb ik gebruikt en wat heb ik ermee gedaan?", "Kan ik mijn recept aan de examinator presenteren en mijn keuzes onderbouwen?", "Welke bereiding is vernieuwend en bij welke trend past die?", "Weet ik welke producten, materialen en middelen ik nodig heb?", "Heb ik getest of bereiden én verpakken binnen 120 minuten lukt?", "Welke taak past bij de ervaring van mijn assistent en waarom?", "Heb ik van alle grond- en hulpstoffen de prijzen en hoeveelheden?", "Kan ik de kostprijs van de drie gerechten én mijn inkoopbudget onderbouwen?", "Kan iemand mijn berekening per gerecht en per persoon volgen?", "Welke basistaak geef ik uit handen en hoe leg ik die duidelijk uit?", "Welke feedbacktechniek uit de les gebruik ik als iets anders loopt dan gepland?", "Hoe moedig ik mijn assistent aan om zelfstandig verder te werken?", "Controleer ik bij mijn assistent zowel de hygiëne als de opmaak?", "Hebben we samen besproken hoe we werken en hoe het resultaat eruit moet zien?"], ["Leg je planning naast je recept en markeer de momenten waarop taken samenkomen.", "Loop je werkplek na vóór je begint. Vergeet verpakkingen en etiketten niet.", "Benoem bij het klaarzetten een risico en vertel hoe je het voorkomt.", "Vertel per techniek waaraan je ziet dat het resultaat goed is.", "Deze indicator heeft een ster. Het schriftelijke minimum is 6,0.", "Noem per gerecht de gewenste structuur, bijvoorbeeld luchtig of krokant.", "Vergelijk de eerste en tweede portie voordat je verpakt.", "Proef bijvoorbeeld de mousse met de garnering. Wat doet die met de smaak?", "Kies materiaal dat de portie goed laat uitkomen.", "Zet je opmaakmaterialen in werkvolgorde klaar.", "Bekijk de presentatie ook na het sluiten van de verpakking.", "Denk aan minder verpakkingsmateriaal. Leg uit hoe het gerecht toch netjes blijft.", "Bewaar per bron een link of titel en één concrete keuze die daaruit volgt.", "Oefen een uitleg van één minuut over je belangrijkste keuze.", "Leg uit wat jouw variant toevoegt voor de klant.", "Loop per recept de lijst voor inkoop en materialen na.", "Klok een proefbereiding en reserveer tijd voor etiketten en koeling.", "Vraag wat de ander al kan en pas de taak daarop aan.", "Noteer prijs, hoeveelheid en verpakkingseenheid naast elkaar.", "Voorlopige lesafspraak · Tel volledige besteleenheden één keer per menu. Houd de kosten van de gebruikte hoeveelheden apart.", "Laat per ingrediënt de berekening en per gerecht het subtotaal zien.", "Laat je assistent de taak in eigen woorden herhalen.", "Benoem concreet wat je ziet en spreek af wat de volgende keer anders gaat.", "Benoem wat goed gaat en geef vertrouwen voor de volgende stap.", "Kijk tijdens het werk mee en stuur tijdig bij.", "Vraag hoe de ander de taak wil aanpakken en vergelijk jullie verwachtingen."], ["1.4 1.8 3.1 3.2 3.3", "4.3 6.1 6.2 6.3 6.4 6.5", "5.1 5.2 5.3", "1.1 1.2 4.1 4.2 4.3", "1.3 1.4 1.5 1.6 1.7 1.8 2.1 2.2 2.3 2.4", "3.1 3.2 4.1 4.2 5.2 5.3"]]
+const flat=indicators.flat()
+const codes=indicators.flatMap((a,i)=>a.map((_,j)=>(i+1)+'.'+(j+1)))
+const byCode=k=>{let i=codes.indexOf(k);return '<b>'+k+' · </b>'+flat[i]}
+function extra(i){
+const relevant=req.filter(r=>r[1]==i||i===2&&r[2]==='H7'||i===1&&r[2]==='H8'||i===5&&r[0]==='Verslag')
+return '<details><summary>Hier moet je aan voldoen</summary>'+relevant.map(r=>'<p><b>'+r[2]+'</b> · '+r[3]+'</p>').join('')+(i===1?'<p><b>Stap 3</b> · Geef je assistent tijdens de hele proeve taken en instructies. Controleer de uitvoering en grijp in bij afwijkingen.</p>':'')+'</details><details><summary>Hierop word je beoordeeld</summary><p>'+(i===5?'Je hebt vooraf akkoord nodig. Het formulier geeft geen apart verslagcijfer. Deze criteria sluiten aan op de inhoud.':'Dit zijn de officiële indicatoren die hierbij passen.')+'</p>'+links[i].split(' ').map(k=>'<p>'+byCode(k)+'</p>').join('')+'</details>'}
+const blocks=['Vooraf','Verslag','Inleveren','Examendag']
+const headings=['Mijn menu en afspraken','Mijn documenten · H1–9','Upload en docentakkoord','Op de examendag','3293 · Bereiden en begeleiden','3293 · Presenteren','3293 · Vernieuwen','3294 · Plannen','3294 · Calculeren','3294 · Aansturen']
+const checks=blocks.map(a=>req.flatMap((r,n)=>r[0]===a?[n]:[])).concat(indicators.map((g,j)=>g.map((_,i)=>26+codes.indexOf((j+1)+'.'+(i+1)))))
+function updateCheck(){
+let n=0
+checks.forEach((g,j)=>{let a=g.filter(k=>state['review'+k]).length;n+=a;let label=$('#check'+j);if(label)label.textContent=a+' / '+g.length})
+$('#finalCount').textContent=n===52?'✓ Doorgenomen':n+' van 52 doorgenomen'
+$('#final').classList.toggle('done',n===52)
+}
+function review(){
+$('#heading').textContent='Mijn examencheck'
+$('#content').innerHTML='<p>Leg je ingevulde Word-format erbij. Vink een vraag aan als je die hebt doorgenomen. Je docent controleert je werk. De app leest geen bestanden en geeft geen oordeel.</p><h3>Opdracht en documenten</h3>'+checks.map((g,j)=>(j===4?'<h3>Waar letten de examinatoren op?</h3><p>Minimaal 5,5 gemiddeld per aspect. Bij de ster voor voedselveiligheid minimaal 6,0.</p>':'')+'<details><summary>'+headings[j]+' <small id="check'+j+'"></small></summary>'+g.map(k=>{
+let i=k-26,r=req[k]
+return '<article><label><input type=checkbox data-key="'+k+'" '+(state['review'+k]?'checked':'')+'><span>'+(r?r[3]:qs[i])+'</span></label>'+(r?'<aside>'+r[2]+(r[5]==='Direct'?' · Direct beoordeeld':r[5]==='Verwant'?' · Verwant criterium, geen apart punt':r[5]==='Gesprek'?' · Ondernemersgesprek':'')+'</aside>':'<details><summary>Tip</summary><p>'+tips[i]+'</p></details>')+(!r||r[4]!=='–'?'<details><summary>Bekijk de bijbehorende criteria</summary>'+(r?r[4].split(' '):[codes[i]]).map(k=>'<p>'+byCode(k)+'</p>').join('')+'</details>':'')+'</article>'}).join('')+'</details>').join('')+'<p>Ook met alle vinkjes lever je je werk zelf in via de ELO.</p>'
+box.querySelectorAll('[data-key]').forEach(x=>x.onchange=()=>{state['review'+x.dataset.key]=x.checked;save();updateCheck()})
+updateCheck();openBox()}
+$('#final').onclick=review;updateCheck()
+function rubric(){return '<p>Bij een onvoldoende voor een minimumvoorwaarde krijgt de betreffende kerntaak een 4,0. Bij één onvoldoende kerntaak is gedeeltelijk herkansen mogelijk volgens de OER.</p>'+indicators.map((list,j)=>'<details><summary>'+(j<3?'3293':'3294')+' · '+['Bereiden','Presenteren','Vernieuwen','Productieplanning','Kosten berekenen','Aanwijzingen geven'][j]+'</summary><ul>'+list.map(x=>'<li>'+x+'</li>').join('')+'</ul></details>').join('')}
+function show(i){$('#heading').textContent=info[i][0];$('#content').innerHTML=(i===5?'<p><b>Beoordelingsformulier</b> · Open het Excel-bestand in de ELO bij Examinering → Voorbereidingsopdracht → Traiteur jaar 2.</p>':'')+info[i].slice(1).map(x=>'<p>'+x+'</p>').join('')+(i===5?rubric():'');openBox()}
+function openBox(){box.showModal();box.scrollTop=0}
+$('#close').onclick=$('#back').onclick=()=>box.close()
+$('#help').onclick=()=>show(7)
+const leads=[
+'Leg je menukeuzes uit in hoofdstuk 1 van je Word-verslag. Werk je recepten uit in hoofdstuk 2–4 en je materialen in hoofdstuk 6.',
+'Jij geeft de hele proeve leiding. De examinator moet kunnen zien en horen hoe je het werk verdeelt, je assistent begeleidt en het resultaat controleert.',
+'<b>Voorlopige lesafspraak · maximaal € 30 voor twee</b><br>Tel voor je budget alle benodigde besteleenheden mee. Bereken daarnaast de kosten van wat je gebruikt. In periode 3 oefen je dit bij Financieel. De rekenvoorbeelden gebruiken fictieve prijzen.',
+'Je hebt 120 minuten voor bereiden en verpakken. Maak in hoofdstuk 8 van je Word-verslag de MEP-lijsten en werkplanning voor jezelf en je assistent.',
+'Noteer je materialen in hoofdstuk 6 van je Word-verslag. Beschrijf in hoofdstuk 8 hoe je portioneert, presenteert en verpakt. Laat dit ook in de keuken zien.',
+'Werk in het originele Word-format van Traiteur jaar 2. Lever je verslag uiterlijk twee weken vooraf in via de ELO. Je hebt akkoord van je docent nodig.'
+]
+const docs='<p><b>Traiteur · jaar 2 · 3293 en 3294</b></p><p>Ga in de ELO naar <b>Informatie &amp; Examinering → Examinering → Proeve van bekwaamheid – Voorbereidingsopdracht</b>.</p><p>Download <b>3293-3294 Proeve Traiteur jaar 2 - format</b>. Bewaar een eigen kopie. Dit is het Word-bestand dat je invult en inlevert.</p><p>Op dezelfde plek staan de proeve met de seizoenslijsten, <i>Etiket maken</i> en het Excel-beoordelingsformulier.</p>'
+$('#docs').onclick=()=>{$('#heading').textContent='Mijn bestanden';$('#content').innerHTML=docs;openBox()}
+function tile(i){
+ const [title,sub,c,k,...items]=data[i]
+ $('#heading').textContent=title
+ const part=j=>'<div class="unit"><div class="explain">'+items[j][1]+'</div><label><input type="checkbox" data-unit="'+j+'" '+(state[i+'-'+j]?'checked':'')+'>Doorgenomen</label></div>'
+ const group=(title,body)=>'<details class="coach"><summary>'+title+'</summary>'+body+'</details>'
+
+ const order=i===0?[0,1,7,2,3,4,5,6]:items.map((_,j)=>j)
+ if(i===1){
+ const section=(title,ids)=>group(title,ids.map(j=>'<div class="unit"><h4>'+items[j][0]+'</h4>'+part(j).replace('<div class="unit">','')).join('')+(ids[0]===2?'<details><summary>Bekijk de zes beoordelingspunten</summary>'+links[1].split(' ').map(k=>'<p>'+byCode(k)+'</p>').join('')+'</details>':''))
+ $('#content').innerHTML='<p>'+leads[1]+'</p>'+section('1 · Vooraf — mijn werkplanning in Word',[0,1])+section('2 · Tijdens de proeve — waarop word ik beoordeeld?',[2,3,4,5])+'<div class="note8"><b>Samen thuis oefenen mag</b><p>Kook het menu samen en oefen je instructie één of twee keer. Fris zo nodig de sandwichmethode op in je boek bij Personeel.</p><p>Ook als jullie het menu al vijf keer hebben gemaakt, blijft jouw rol dezelfde. Laat tijdens de proeve zien dat jij leidinggeeft en het werk van je assistent controleert.</p></div>'
+ }else $('#content').innerHTML='<p>'+leads[i]+'</p>'+(i===5?group('Waar vind ik het originele Word-format?',docs)+group('Vóór ik inlever','<p>Controleer voorblad, inleiding en alle negen hoofdstukken. Vervang alle voorbeeldteksten door je eigen werk. Werk de hele inhoudsopgave bij en controleer je tabellen.</p><p>Ga naar Examinering → Voorbereidingsopdracht in de ELO. Upload je bestand en lever het in. Controleer daarna het akkoord van je docent.</p>'):'')+(order.map(j=>group(items[j][0],part(j))).join(''))+group('Exameneisen en beoordeling',extra(i))
+ if(i===0)ingredients()
+ box.querySelectorAll('[data-unit]').forEach(x=>x.onchange=()=>{state[i+'-'+x.dataset.unit]=x.checked;save();render()})
+ openBox()
+}
+function render(){let done=0;$('#grid').innerHTML=data.map(([title,sub,c,k,...list],i)=>{let total=list.length,n=Array.from({length:total},(_,j)=>state[i+'-'+j]).filter(Boolean).length,all=n===total;if(all)done++;return '<button class="tile '+(all?'done':'')+'" onclick="tile('+i+')"><div class=badge style="background:'+c+';color:'+k+'">'+icon([1,0,2,9,10,3][i])+'</div><div><b>'+title+'</b><span>'+sub+'</span><strong>'+(all?'✓ Afgerond':n+' van '+total+' doorgenomen')+'</strong></div>'+icon(4)+'</button>'}).join('')
+$('#count').textContent=done+' van 6 afgerond';$('#bar').value=done}
+$('#route').innerHTML=['Start','Voorbereiden','Uitwerken','Inleveren','Proeve'].map((v,i)=>'<button onclick="show('+i+')"><b>'+(i+1)+'</b>'+v+'</button>').join('')
+$('main nav').innerHTML=info.slice(4,7).map(([v],i)=>'<button onclick="show('+(4+i)+')">'+icon(i+5)+v+'</button>').join('')
+const dt=$('#date'),day=86400000
+function countdown(n){if(n<0)return 'Voorbij';if(!n)return 'Vandaag';let w=Math.floor(n/7),d=n%7;return [w?w+(w===1?' week':' weken'):'',d?d+(d===1?' dag':' dagen'):''].filter(Boolean).join(' en ')}
+function update(){let now=new Date(),exam=dt.valueAsNumber,ok=Number.isFinite(exam)&&dt.validity.valid,remaining=(exam-Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()))/day,fmt=n=>new Date(n).toLocaleDateString('nl-NL',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'})
+$('#due').textContent=ok?fmt(exam-14*day):'14 dagen vooraf';$('#left').textContent=ok?(remaining<14?'Deadline verstreken':remaining===14?'Vandaag inleveren':'Nog '+countdown(remaining-14)):'Voorbereidingsopdracht'
+$('#until').textContent=ok?countdown(remaining):'Vul je datum in';$('#when').textContent=ok?fmt(exam):'Vraag je docent'}
+dt.value=state.exam||'';dt.oninput=()=>{state.exam=dt.value;save();update()};update();render();setInterval(update,60000)
+function welcome(){
+ $('#heading').textContent='Begin vandaag aan je verslag'
+ $('#content').innerHTML='<p>Over ongeveer een halfjaar doe je je proeve. Je hebt tijd nodig om je menu te testen, samen te oefenen en je kosten te berekenen. Een deel leer je nog in de les.</p><p><b>Vandaag</b><br>Download het originele Word-format uit de ELO bij Voorbereidingsopdracht van Traiteur jaar 2. Bewaar je eigen kopie en noteer je eerste menu-idee.</p><p><b>Werk alle zes de tegels door</b><br>Werk je keuzes, recepten, berekeningen en planning uit in Word. De vinkjes houden alleen bij wat je hebt doorgenomen.</p><div class="note8"><b>Uiterlijk twee weken vóór de proeve</b><br>Lever je volledige verslag zelf in via de ELO. Je hebt akkoord van je docent nodig om mee te doen.</div>'
+ $('#back').textContent='Naar mijn voorbereiding'
+ box.addEventListener('close',()=>{state.welcome=true;save();$('#back').textContent='Terug naar overzicht'},{once:true})
+ openBox()
+}
+$('#again').onclick=welcome
+if(!state.welcome)welcome()
+</script>
+<script src="../../../../academy-navigation.js" data-academy-return-href="../../../../index.html#/traiteur/leerjaar-2/speciaal/eindexamen-proeven-van-bekwaamheid" data-academy-return-label="← Terug naar SVO Academy"></script></html>
