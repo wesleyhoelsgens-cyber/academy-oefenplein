@@ -10,6 +10,7 @@ const academyIndex = path.join(root, "index.html");
 const expectedRoutes = new Map(Object.entries({
     "modules/traiteur/leerjaar-2/proeven-van-bekwaamheid/mijn-proeve.html": "#/traiteur/leerjaar-2/speciaal/eindexamen-proeven-van-bekwaamheid",
     "modules/traiteur/leerjaar-2/proeven-van-bekwaamheid/examentrainer.html": "#/traiteur/leerjaar-2/speciaal/eindexamen-proeven-van-bekwaamheid",
+    "modules/traiteur/leerjaar-2/proeven-van-bekwaamheid/examenhandleiding.html": "#/traiteur/leerjaar-2/speciaal/eindexamen-proeven-van-bekwaamheid",
     "modules/traiteur/leerjaar-2/periode-5/voedingskennis-smaakleer/voedingskennis-smaakleer-trainer.html": "#/traiteur/leerjaar-2/periode-5",
     "modules/traiteur/leerjaar-2/periode-5/voedingskennis/flashcardgame-herhaling-voedingskennis.html": "#/traiteur/leerjaar-2/periode-5",
     "modules/traiteur/leerjaar-2/periode-5/begrippenlijst/begrippenformulier-dieten-microbiologie-eetwensen.html": "#/traiteur/leerjaar-2/periode-5",
