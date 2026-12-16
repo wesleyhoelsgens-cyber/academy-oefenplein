@@ -229,6 +229,15 @@ const academyData = {
                             bestand: "modules/traiteur/leerjaar-2/proeven-van-bekwaamheid/mijn-proeve.html",
                             actieLabel: "Open mijn proeve",
                             beschikbaar: true
+                        }, {
+                            id: "traiteur-examentrainer",
+                            titel: "Examentrainer",
+                            type: "Printbare vragenlijst",
+                            duur: "Oefenen in duo’s",
+                            beschrijving: "Oefen klantadvies en het ondernemersgesprek. Print de vragen en bespreek ook hygiëne en verspilling.",
+                            bestand: "modules/traiteur/leerjaar-2/proeven-van-bekwaamheid/examentrainer.html",
+                            actieLabel: "Open de oefenvragen",
+                            beschikbaar: true
                         }]
                     }]
                 },
