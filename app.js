@@ -232,11 +232,11 @@ const academyData = {
                         }, {
                             id: "traiteur-examentrainer",
                             titel: "Examentrainer",
-                            type: "Printbare vragenlijst",
+                            type: "Beoordelingscriteria",
                             duur: "Oefenen in duo’s",
-                            beschrijving: "Oefen klantadvies en het ondernemersgesprek. Print de vragen en bespreek ook hygiëne en verspilling.",
+                            beschrijving: "Kijk door de ogen van de examinator. Ontdek waarop je wordt beoordeeld en oefen samen de examengesprekken.",
                             bestand: "modules/traiteur/leerjaar-2/proeven-van-bekwaamheid/examentrainer.html",
-                            actieLabel: "Open de oefenvragen",
+                            actieLabel: "Open de examentrainer",
                             beschikbaar: true
                         }]
                     }]
