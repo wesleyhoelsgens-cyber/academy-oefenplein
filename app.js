@@ -238,6 +238,15 @@ const academyData = {
                             bestand: "modules/traiteur/leerjaar-2/proeven-van-bekwaamheid/examentrainer.html",
                             actieLabel: "Open de examentrainer",
                             beschikbaar: true
+                        }, {
+                            id: "traiteur-examenhandleiding",
+                            titel: "Voor de examinator",
+                            type: "Examenhandleiding",
+                            duur: "3293 en 3294",
+                            beschrijving: "Voorbereiding, tijdschema en afronding van de proeve. Raadpleeg de beoordelingscriteria en druk het draaiboek af.",
+                            bestand: "modules/traiteur/leerjaar-2/proeven-van-bekwaamheid/examenhandleiding.html",
+                            actieLabel: "Open de handleiding",
+                            beschikbaar: true
                         }]
                     }]
                 },
